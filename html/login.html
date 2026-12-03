@@ -1,23 +1,121 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <form action="">
-        <h1>Đăng nhập</h1>
-        <div>
-            <label for="">Email</label>
-            <input type="email">
-        </div>
-        <br><br>
-        <div>
-            <label for="">Password</label>
-            <input type="password">
-        </div>
-        <input type="submit" value="Đăng nhập"> 
-    </form>
-</body>
-</html>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <div class="cinema-backdrop">
+        <div class="overlay"></div>
+
+        <header class="top-bar">
+        <div class="brand-logo">Lucky pizza</div>
+        </header>
+
+        <main class="auth-container">
+        <!-- FORM ĐĂNG NHẬP (SIGN IN) -->
+        <form id="loginForm" class="auth-card" novalidate>
+            <h1>Sign In</h1>
+
+            <div class="input-group">
+            <input
+                type="text"
+                id="loginUsername"
+                placeholder="Username hoặc Email"
+                autocomplete="username"
+            />
+            <small class="error-text" id="loginUsernameError"></small>
+            </div>
+
+            <div class="input-group">
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Password (8 - 20 ký tự)"
+                autocomplete="current-password"
+            />
+            <small class="error-text" id="loginPasswordError"></small>
+            </div>
+
+            <p id="loginStatus" class="status-message" aria-live="polite"></p>
+
+            <button type="submit" class="btn-primary">Sign In</button>
+
+            <div class="form-meta">
+            <label class="remember-me">
+                <input type="checkbox" id="rememberMe" />
+                <span>Remember me</span>
+            </label>
+            <a href="#" id="needHelpLink" class="help-link">Need help?</a>
+            </div>
+
+            <div class="switch-auth">
+            <span>New to MindX Cinema?</span>
+            <button type="button" id="showRegisterBtn" class="link-btn">
+                Sign up now
+            </button>
+            </div>
+        </form>
+
+        <!-- FORM ĐĂNG KÝ (SIGN UP) -->
+        <form id="registerForm" class="auth-card hidden" novalidate>
+            <h1>Sign Up</h1>
+
+            <div class="input-group">
+            <input
+                type="text"
+                id="registerUsername"
+                placeholder="Username (6 - 18 ký tự)"
+                autocomplete="username"
+            />
+            <small class="error-text" id="registerUsernameError"></small>
+            </div>
+
+            <div class="input-group">
+            <input
+                type="email"
+                id="registerEmail"
+                placeholder="Email"
+                autocomplete="email"
+            />
+            <small class="error-text" id="registerEmailError"></small>
+            </div>
+
+            <div class="input-group">
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Password (8 - 20 ký tự)"
+                autocomplete="new-password"
+            />
+            <small class="error-text" id="registerPasswordError"></small>
+            </div>
+
+            <div class="input-group">
+            <input
+                type="password"
+                id="verifyPassword"
+                placeholder="Verify Password"
+                autocomplete="new-password"
+            />
+            <small class="error-text" id="verifyPasswordError"></small>
+            </div>
+
+            <p id="registerStatus" class="status-message" aria-live="polite"></p>
+
+            <button type="submit" class="btn-primary">Sign Up</button>
+
+            <div class="switch-auth">
+            <span>Already have an account?</span>
+            <button type="button" id="showLoginBtn" class="link-btn">
+                Sign in now
+            </button>
+            </div>
+        </form>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    </body>
+    </html>
