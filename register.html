@@ -1,0 +1,92 @@
+    <!DOCTYPE html>
+    <html lang="vi">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng ký - Weathermaps</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/register.css" />
+    </head>
+    <body>
+    <!-- HEADER DÙNG CHUNG -->
+    <header class="wm-header">
+        <div class="wm-container wm-header-inner">
+        <a href="index.html" class="wm-brand">
+            <span class="wm-brand-icon">🌤️</span>
+            <span>Weathermaps</span>
+        </a>
+
+        <nav class="wm-nav">
+            <a href="index.html">Bản đồ Tết</a>
+            <a href="index.html#weather-section">Thời tiết 3 miền</a>
+            <a href="index.html#suggest-section">Gợi ý du xuân</a>
+        </nav>
+
+        <a href="login.html" class="wm-btn wm-btn-outline">Đăng nhập</a>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG RIÊNG TRANG ĐĂNG KÝ -->
+    <main class="register-main">
+        <div class="wm-container register-grid">
+        <!-- Cột trái: Banner Tết -->
+        <section class="promo-card">
+            <div class="promo-icons">🌸 🌏 🧳</div>
+            <h1>CHÀO XUÂN MỚI!</h1>
+            <p>Lên lịch du xuân và xem thời tiết 3 miền cùng Weathermaps</p>
+            <span class="promo-badge">Sẵn sàng!</span>
+        </section>
+
+        <!-- Cột phải: Form đăng ký -->
+        <section class="form-card">
+            <h2>Tạo tài khoản Weathermaps</h2>
+            <p class="form-subtitle">Điền thông tin để lưu lịch trình du xuân</p>
+
+            <div id="registerAlert" class="wm-alert" role="alert"></div>
+
+            <form id="registerForm" novalidate>
+            <div class="form-group">
+                <label for="fullName">Họ và tên</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Nhập họ và tên" autocomplete="name" />
+                <small class="form-error" data-for="fullName"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Nhập địa chỉ email" autocomplete="email" />
+                <small class="form-error" data-for="email"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mật khẩu</label>
+                <input type="password" id="password" name="password" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password" />
+                <small class="form-error" data-for="password"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">Nhập lại mật khẩu</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Nhập lại mật khẩu" autocomplete="new-password" />
+                <small class="form-error" data-for="confirmPassword"></small>
+            </div>
+
+            <button type="submit" class="wm-btn wm-btn-primary submit-btn">Đăng ký ngay</button>
+            </form>
+
+            <p class="login-redirect">
+            Đã có tài khoản? <a href="login.html">Đăng nhập</a>
+            </p>
+        </section>
+        </div>
+    </main>
+
+    <!-- FOOTER DÙNG CHUNG -->
+    <footer class="wm-footer">
+        <div class="wm-container wm-footer-inner">
+        <span>© 2026 Weathermaps - Ứng dụng xem thời tiết du xuân</span>
+        <span>☀️ Chúc bạn chuyến du xuân thuận lợi</span>
+        </div>
+    </footer>
+
+    <script src="js/register.js"></script>
+    </body>
+    </html>
