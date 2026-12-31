@@ -1,0 +1,74 @@
+    [
+    {
+        "id": "hanoi",
+        "name": "Hà Nội",
+        "region": "Bắc",
+        "lat": 21.0285,
+        "lng": 105.8542,
+        "desc": "Dạo Hồ Gươm, phố cổ và chợ hoa Hàng Lược ngày Tết."
+    },
+    {
+        "id": "sapa",
+        "name": "Sa Pa",
+        "region": "Bắc",
+        "lat": 22.3364,
+        "lng": 103.8438,
+        "desc": "Ngắm hoa đào rừng, săn mây đầu năm tại Lào Cai."
+    },
+    {
+        "id": "ninhbinh",
+        "name": "Ninh Bình",
+        "region": "Bắc",
+        "lat": 20.2506,
+        "lng": 105.9745,
+        "desc": "Du xuân Tràng An, chùa Bái Đính cầu an đầu năm."
+    },
+    {
+        "id": "danang",
+        "name": "Đà Nẵng",
+        "region": "Trung",
+        "lat": 16.0544,
+        "lng": 108.2022,
+        "desc": "Đường hoa Bạch Đằng, cầu Rồng và biển Mỹ Khê."
+    },
+    {
+        "id": "hoian",
+        "name": "Hội An",
+        "region": "Trung",
+        "lat": 15.8801,
+        "lng": 108.338,
+        "desc": "Phố cổ đèn lồng rực rỡ, thả hoa đăng đầu xuân."
+    },
+    {
+        "id": "dalat",
+        "name": "Đà Lạt",
+        "region": "Trung",
+        "lat": 11.9404,
+        "lng": 108.4583,
+        "desc": "Ngắm mai anh đào nở rộ giữa tiết trời se lạnh."
+    },
+    {
+        "id": "hcm",
+        "name": "TP. Hồ Chí Minh",
+        "region": "Nam",
+        "lat": 10.8231,
+        "lng": 106.6297,
+        "desc": "Đường hoa Nguyễn Huệ, chợ hoa bến Bình Đông."
+    },
+    {
+        "id": "vungtau",
+        "name": "Vũng Tàu",
+        "region": "Nam",
+        "lat": 10.346,
+        "lng": 107.0843,
+        "desc": "Du xuân biển xanh, nắng ấm cùng gia đình."
+    },
+    {
+        "id": "phuquoc",
+        "name": "Phú Quốc",
+        "region": "Nam",
+        "lat": 10.2899,
+        "lng": 103.984,
+        "desc": "Nghỉ dưỡng biển đảo nắng đẹp dịp đầu năm."
+    }
+    ]

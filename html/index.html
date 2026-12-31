@@ -1,0 +1,126 @@
+    <!DOCTYPE html>
+    <html lang="vi">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weathermaps - Bản Đồ Du Xuân &amp; Thời Tiết 3 Miền</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- CSS dùng chung & riêng của trang chủ -->
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/index.css" />
+    </head>
+    <body>
+    <!-- HEADER DÙNG CHUNG -->
+    <header class="wm-header">
+        <div class="wm-container wm-header-inner">
+        <a href="index.html" class="wm-brand">
+            <span class="wm-brand-icon">🌤️</span>
+            <span>Weathermaps</span>
+        </a>
+
+        <nav class="wm-nav">
+            <a href="index.html">Bản đồ Tết</a>
+            <a href="places.html">Thời tiết 3 miền</a>
+            <a href="#suggest-section">Gợi ý du xuân</a>
+        </nav>
+
+        <div id="authActions" class="auth-actions">
+            <a href="login.html" class="wm-btn wm-btn-outline">Đăng nhập</a>
+            <a href="register.html" class="wm-btn wm-btn-primary">Đăng ký</a>
+        </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG CHÍNH TRANG CHỦ -->
+    <main class="home-main">
+        <div class="wm-container">
+        <!-- Tìm kiếm & Lọc 3 miền -->
+        <section class="controls-bar">
+            <form id="searchForm" class="search-form">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Tìm kiếm địa điểm du xuân (VD: Đà Lạt, Sa Pa, Phú Quốc...)"
+            />
+            <button type="submit" class="wm-btn wm-btn-primary">Tìm</button>
+            </form>
+
+            <div class="region-filters" id="regionFilters">
+            <button class="region-btn active" data-region="all" type="button">Tất cả 3 miền</button>
+            <button class="region-btn" data-region="Bắc" type="button">Miền Bắc</button>
+            <button class="region-btn" data-region="Trung" type="button">Miền Trung</button>
+            <button class="region-btn" data-region="Nam" type="button">Miền Nam</button>
+            </div>
+
+            <div id="statusAlert" class="wm-alert" role="alert"></div>
+        </section>
+
+        <!-- Bố cục 2 cột: Bản đồ + Thời tiết -->
+        <div class="dashboard-grid">
+            <!-- Cột trái: Bản đồ thời tiết Việt Nam -->
+            <section id="map-section" class="panel-card map-card">
+            <div class="panel-header">
+                <h2>🗺️ Bản đồ thời tiết Việt Nam</h2>
+                <span id="markerCount" class="user-pill">9 điểm du xuân</span>
+            </div>
+            <div id="map"></div>
+            <p class="place-hint">Nhấn vào từng điểm đánh dấu trên bản đồ để xem dự báo thời tiết và gợi ý mặc đồ Tết.</p>
+            </section>
+
+            <!-- Cột phải: Thời tiết, Gợi ý & Lịch trình đã lưu -->
+            <div class="side-column">
+            <section id="weather-section" class="panel-card weather-card">
+                <div class="panel-header">
+                <h2 id="weatherTitle">Thời tiết tại Hà Nội</h2>
+                <button id="savePlaceBtn" class="wm-btn wm-btn-primary" type="button" style="padding: 6px 14px; font-size: 0.85rem;">
+                    + Lưu điểm này
+                </button>
+                </div>
+
+                <div class="weather-current">
+                <div class="weather-main-temp">
+                    <span id="weatherIcon" class="weather-icon">⛅</span>
+                    <div>
+                    <div id="weatherTemp" class="temp-value">--°C</div>
+                    <div id="weatherDesc" class="weather-desc">Đang tải dữ liệu...</div>
+                    </div>
+                </div>
+                <div class="weather-meta">
+                    <div>Độ ẩm: <strong id="weatherHumidity">--%</strong></div>
+                    <div>Gió: <strong id="weatherWind">-- km/h</strong></div>
+                </div>
+                </div>
+
+                <div id="forecastRow" class="forecast-row"></div>
+            </section>
+
+            <section id="suggest-section" class="panel-card outfit-card">
+                <h3>👘 Gợi ý trang phục Tết</h3>
+                <p id="outfitTip">Chọn một địa điểm trên bản đồ để nhận gợi ý trang phục du xuân phù hợp.</p>
+            </section>
+
+            <section class="panel-card saved-card">
+                <div class="panel-header">
+                <h2>📌 Danh sách chuyến đi đã lưu</h2>
+                </div>
+                <ul id="savedList" class="saved-list"></ul>
+            </section>
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <!-- FOOTER DÙNG CHUNG -->
+    <footer class="wm-footer">
+        <div class="wm-container wm-footer-inner">
+        <span>© 2026 Weathermaps - Ứng dụng xem thời tiết du xuân</span>
+        <span>Chính sách bảo mật | Liên hệ</span>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS & JS riêng của trang chủ -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../js/index.js"></script>
+    </body>
+    </html>

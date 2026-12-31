@@ -1,0 +1,310 @@
+    .home-main {
+    flex: 1;
+    padding: 24px 0 40px;
+    }
+
+    /* Thanh tìm kiếm & lọc miền */
+    .controls-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+    }
+
+    .search-form {
+    width: min(620px, 100%);
+    display: flex;
+    gap: 8px;
+    }
+
+    .search-form input {
+    flex: 1;
+    padding: 11px 16px;
+    border-radius: 999px;
+    border: 1.5px solid var(--wm-border);
+    background-color: var(--wm-surface);
+    font-size: 0.95rem;
+    color: var(--wm-text);
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-form input:focus {
+    border-color: var(--wm-secondary);
+    box-shadow: 0 0 0 3px rgba(245, 196, 107, 0.35);
+    }
+
+    .region-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    }
+
+    .region-btn {
+    padding: 8px 20px;
+    border-radius: 999px;
+    border: 1.5px solid var(--wm-border);
+    background-color: var(--wm-surface);
+    color: var(--wm-text);
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    }
+
+    .region-btn:hover {
+    border-color: var(--wm-secondary);
+    background-color: var(--wm-highlight);
+    }
+
+    .region-btn.active[data-region="all"] {
+    background-color: var(--wm-text);
+    border-color: var(--wm-text);
+    color: #FFFFFF;
+    }
+
+    .region-btn.active[data-region="Bắc"] {
+    background-color: var(--wm-primary);
+    border-color: var(--wm-primary);
+    color: #FFFFFF;
+    }
+
+    .region-btn.active[data-region="Trung"] {
+    background-color: var(--wm-secondary);
+    border-color: var(--wm-secondary);
+    color: var(--wm-text);
+    }
+
+    .region-btn.active[data-region="Nam"] {
+    background-color: var(--wm-accent);
+    border-color: var(--wm-accent);
+    color: var(--wm-text);
+    }
+
+    /* Bố cục 2 cột chính */
+    .dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 24px;
+    align-items: start;
+    }
+
+    .panel-card {
+    background-color: var(--wm-surface);
+    border: 1.5px solid var(--wm-border);
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(45, 42, 38, 0.05);
+    }
+
+    .panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+    }
+
+    .panel-header h2 {
+    font-size: 1.15rem;
+    color: var(--wm-text);
+    }
+
+    /* Cột trái: Bản đồ Leaflet */
+    .map-card {
+    border-top: 5px solid var(--wm-primary);
+    }
+
+    #map {
+    width: 100%;
+    height: 490px;
+    border-radius: 12px;
+    border: 1px solid var(--wm-border);
+    z-index: 1;
+    }
+
+    .place-hint {
+    margin-top: 10px;
+    font-size: 0.85rem;
+    color: var(--wm-muted);
+    }
+
+    /* Cột phải: Thời tiết, Gợi ý & Đã lưu */
+    .side-column {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    }
+
+    .weather-card {
+    border-top: 5px solid var(--wm-secondary);
+    }
+
+    .weather-current {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0 16px;
+    border-bottom: 1px solid var(--wm-border);
+    }
+
+    .weather-main-temp {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    }
+
+    .weather-icon {
+    font-size: 2.6rem;
+    }
+
+    .temp-value {
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--wm-primary);
+    }
+
+    .weather-desc {
+    font-size: 0.9rem;
+    color: var(--wm-muted);
+    margin-top: 4px;
+    }
+
+    .weather-meta {
+    text-align: right;
+    font-size: 0.88rem;
+    color: var(--wm-text);
+    display: grid;
+    gap: 4px;
+    }
+
+    .forecast-row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-top: 14px;
+    }
+
+    .forecast-item {
+    background-color: var(--wm-bg);
+    border: 1px solid var(--wm-border);
+    border-radius: 12px;
+    padding: 8px 4px;
+    text-align: center;
+    font-size: 0.78rem;
+    }
+
+    .forecast-item .fc-day {
+    font-weight: 700;
+    margin-bottom: 4px;
+    }
+
+    .forecast-item .fc-icon {
+    font-size: 1.2rem;
+    margin-bottom: 2px;
+    }
+
+    .forecast-item .fc-temp {
+    font-weight: 600;
+    color: var(--wm-text);
+    }
+
+    /* Gợi ý trang phục Tết */
+    .outfit-card {
+    background-color: var(--wm-highlight);
+    border: 2px solid var(--wm-secondary);
+    }
+
+    .outfit-card h3 {
+    font-size: 1.02rem;
+    margin-bottom: 6px;
+    }
+
+    .outfit-card p {
+    font-size: 0.92rem;
+    color: #464038;
+    }
+
+    /* Danh sách chuyến đi đã lưu */
+    .saved-card {
+    border-top: 5px solid var(--wm-accent);
+    }
+
+    .saved-list {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+    }
+
+    .saved-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    background-color: var(--wm-bg);
+    border: 1px solid var(--wm-border);
+    font-size: 0.9rem;
+    }
+
+    .saved-item-name {
+    font-weight: 600;
+    cursor: pointer;
+    }
+
+    .saved-item-name:hover {
+    color: var(--wm-primary);
+    }
+
+    .saved-empty {
+    color: var(--wm-muted);
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 8px 0;
+    }
+
+    .btn-remove {
+    background: transparent;
+    border: none;
+    color: var(--wm-primary);
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.85rem;
+    }
+
+    /* Cụm nút tài khoản ở Header */
+    .auth-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    }
+
+    .user-pill {
+    padding: 6px 12px;
+    border-radius: 999px;
+    background-color: var(--wm-highlight);
+    border: 1.5px solid var(--wm-secondary);
+    font-size: 0.88rem;
+    font-weight: 700;
+    }
+
+    @media (max-width: 960px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #map {
+        height: 360px;
+    }
+    }
+
+    @media (max-width: 520px) {
+    .forecast-row {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    }
